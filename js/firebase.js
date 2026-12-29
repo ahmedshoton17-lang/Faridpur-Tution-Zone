@@ -9,8 +9,8 @@ const firebaseConfig = {
   projectId: "faridpur-tuition-zone",
   storageBucket: "faridpur-tuition-zone.firebasestorage.app",
   messagingSenderId: "768530169966",
-  appId: "1:768530169966:web:5f37e88c3acfe33154667f",
-  measurementId: "G-SE3DMZHQN6"
+  appId: "1:768530169966:web:3b5e644f50916cc854667f",
+  measurementId: "G-PMZZ81MWPF"
 };
 
 export const configured = !Object.values(firebaseConfig).some(v => v.startsWith("PASTE_"));
