@@ -1,7 +1,7 @@
 import {auth,configured} from "./firebase.js";
 import {signInWithEmailAndPassword,sendEmailVerification,signOut} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 const $=id=>document.getElementById(id);
-const ADMIN_EMAIL="ahmadshoton17@gmail.com";
+const ADMIN_EMAIL="ahmedshoton17@gmail.com";
 $("loginForm").addEventListener("submit",async e=>{
  e.preventDefault();const msg=$("message"),btn=$("submitBtn");msg.className="message";msg.textContent="";
  if(!configured){msg.classList.add("error");msg.textContent="Firebase config not set. Configure js/firebase.js first." ;return;}
